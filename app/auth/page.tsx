@@ -80,7 +80,7 @@ const handleLogin = async () => {
         fontFamily: 'cursive',
         marginBottom: '25px'
       }}>
-        Instagram
+        Log-in/Sign-up
       </h1>
 
       <input
